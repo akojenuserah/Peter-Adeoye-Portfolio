@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f3efe9;
+  --background-soft: #f7f4ef;
+  --panel: rgba(255, 255, 255, 0.72);
+  --panel-strong: rgba(255, 255, 255, 0.9);
+  --card: rgba(255, 255, 255, 0.8);
+  --border: rgba(17, 17, 17, 0.09);
+  --foreground: #111111;
+  --muted: #4b4b4b;
+  --soft: #7a7a7a;
+  --accent: #0d0d0d;
+  --accent-2: #d7d0c5;
+  --accent-purple: #7d5dff;
+  --accent-green: #3ccc73;
+  --shadow-color: rgba(17, 17, 17, 0.08);
+  --destructive: #dc2626;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-background-soft: var(--background-soft);
+  --color-panel: var(--panel);
+  --color-panel-strong: var(--panel-strong);
+  --color-card: var(--card);
+  --color-border: var(--border);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-soft: var(--soft);
+  --color-accent: var(--accent);
+  --color-accent-2: var(--accent-2);
+  --color-accent-purple: var(--accent-purple);
+  --color-accent-green: var(--accent-green);
+  --color-destructive: var(--destructive);
+
+  --font-sans: var(--font-manrope), "Segoe UI", sans-serif;
+  --font-heading: var(--font-instrument-sans), var(--font-manrope), sans-serif;
+  --font-serif: var(--font-pt-serif), Georgia, serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  line-height: 1.6;
+  font-family: var(--font-sans);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
