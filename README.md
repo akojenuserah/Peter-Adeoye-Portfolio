@@ -1,17 +1,37 @@
-# Peter Portfolio
+# Peter Adeoye Portfolio
 
-A Node.js portfolio website inspired by modern founder and product-focused personal sites.
+The public portfolio is a static Next.js site. Its content is stored in
+`frontend/lib/site-content.json`, and its images are served from
+`frontend/public/assets`. The public site does not require the backend or a
+MongoDB connection. The admin editor is disabled in this static deployment.
 
 ## Run locally
 
 ```bash
+cd frontend
 npm install
-npm start
+npm run dev
 ```
 
-Then open `http://localhost:3000`.
+Open `http://localhost:3000`.
 
-## Scripts
+## Build
 
-- `npm start`: start the server
-- `npm run dev`: start the server with watch mode
+```bash
+cd frontend
+npm run build
+```
+
+The static site is exported to `frontend/out`.
+
+## Deploy on Vercel
+
+Set the Vercel project's **Root Directory** to `frontend` and deploy it as a
+Next.js project. No backend URL or database environment variables are needed
+for the public portfolio.
+
+## Update content or images
+
+Edit `frontend/lib/site-content.json` for portfolio text and image paths. Put
+new local images under `frontend/public/assets` and reference them with paths
+such as `/assets/projects/example.png`. Rebuild and redeploy to publish updates.
